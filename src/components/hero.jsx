@@ -1,13 +1,13 @@
 import { useEffect, useRef, useState } from 'react'
-import { Github, Linkedin, Mail, ArrowDown, Sparkles, MousePointer2 } from 'lucide-react'
+import { Github, Linkedin, Mail, ArrowDown, MousePointer2 } from 'lucide-react'
 
 const roleLabels = [
-  'Futur développeur web full-stack',
-  "Étudiant en école d'ingénieur informatique",
+  'Développement logiciel & data',
+  'Applications web, mobile et analyse de données',
 ]
 
 const quickFacts = [
-  { label: 'Objectif', value: 'Alternance 2026' },
+  { label: 'Objectif', value: 'Alternance' },
   { label: 'Zone', value: 'Paris' },
 ]
 
@@ -199,7 +199,7 @@ export default function Hero() {
             </div>
 
             <p className="mt-6 max-w-2xl text-base leading-8 text-slate-100/88 md:text-lg">
-              Étudiant en développement web et applications. J'aspire à devenir un développeur full-stack compétent.
+              Je conçois des applications et des outils d’analyse, de l’intégration d’API à la visualisation des données. Je souhaite développer mes compétences en data et en ingénierie logicielle.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3 text-sm text-white/90">
@@ -268,27 +268,23 @@ export default function Hero() {
                 </div>
               </div>
 
-              <p className="text-sm uppercase tracking-[0.22em] text-emerald-700">Focus 2026</p>
+              <p className="text-sm uppercase tracking-[0.22em] text-emerald-700">Mes domaines</p>
               <h2 className="mt-3 text-3xl font-bold leading-tight text-slate-950">
-                Créer une présence digitale qui donne envie d’explorer.
+                Du développement à la donnée.
               </h2>
               <p className="italic mt-4 text-sm leading-7 text-slate-700">
-                Un portfolio est une collection ciblée de travaux qui montre les efforts individuels, les progrès et les prestations de l'apprenant·e dans un ou plusieurs domaines
+                Des projets concrets pour explorer les données, créer des interfaces utiles et fiabiliser la logique métier.
               </p>
 
-              <div className="mt-8 space-y-4">
-                {[72, 84, 91].map((value, index) => (
-                  <div key={value}>
-                    <div className="mb-2 flex items-center justify-between text-sm text-slate-800">
-                      <span>{['UI motion', 'Lisibilité', 'Interactivité'][index]}</span>
-                      <span>{value}%</span>
-                    </div>
-                    <div className="h-2 rounded-full bg-slate-200/80">
-                      <div
-                        className="animate-shimmer h-full rounded-full bg-[linear-gradient(90deg,#0ea5e9a6,#22c55eeb,#7dd3fca6)]"
-                        style={{ width: `${value}%` }}
-                      />
-                    </div>
+              <div className="mt-8 space-y-3">
+                {[
+                  ['Data & analyse', 'Python · SQL · Streamlit'],
+                  ['Développement web & mobile', 'React · TypeScript · Expo'],
+                  ['Qualité logicielle', 'API REST · Tests unitaires'],
+                ].map(([label, tools]) => (
+                  <div key={label} className="rounded-2xl border border-slate-200 bg-white/70 px-4 py-3">
+                    <p className="text-sm font-semibold text-slate-900">{label}</p>
+                    <p className="mt-1 text-xs text-slate-600">{tools}</p>
                   </div>
                 ))}
               </div>

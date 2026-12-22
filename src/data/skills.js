@@ -20,7 +20,7 @@ const skillCategories = [
     color: 'from-emerald-500 to-teal-500',
     summary: 'APIs, logique serveur et structuration fonctionnelle.',
     detail: 'Je peux contribuer sur la logique applicative et la mise en place d’une base backend cohérente, notamment en PHP ou autour d’APIs.',
-    skills: ['Python', 'API REST', 'PHP','Symfony', 'C#'],
+    skills: ['Python', 'API REST', 'PHP','Symfony', 'C#', 'Tests unitaires'],
     metrics: [
       { label: 'API et logique métier', value: 70 },
       { label: 'Architecture', value: 70 },
@@ -32,8 +32,8 @@ const skillCategories = [
     title: 'Base de données',
     color: 'from-orange-500 to-red-500',
     summary: 'Modélisation, requêtes et persistance des données.',
-    detail: 'Je sais travailler avec des schémas relationnels, écrire des requêtes SQL utiles et connecter les données à une application avec des outils comme Prisma.',
-    skills: ['PostgreSQL', 'MongoDB','Prisma', 'SQL'],
+    detail: 'Je travaille avec des schémas relationnels et des requêtes SQL. Avec DataTrack, j’explore les données de vente via Pandas et Streamlit et vérifie leur qualité.',
+    skills: ['PostgreSQL', 'MongoDB','Prisma', 'SQL', 'SQLite', 'Pandas', 'Streamlit'],
     metrics: [
       { label: 'Requêtes SQL', value: 60 },
       { label: 'Modélisation', value: 50 },

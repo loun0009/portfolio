@@ -21,7 +21,23 @@ import sky8 from '../assets/sky8.PNG';
 import sky9 from '../assets/sky9.PNG';
 import sky10 from '../assets/sky10.jpg';
 
+import datatrackRevenue from '../assets/datatrack-revenue.png';
+import datatrackCategories from '../assets/datatrack-categories.png';
+
 const projects = [
+  {
+    title: 'DataTrack — Analyse des ventes',
+    description: 'Tableau de bord interactif développé avec Python, SQL et Streamlit pour analyser des ventes fictives, comparer deux périodes et vérifier la qualité des données.',
+    image: datatrackRevenue,
+    media: [
+      { type: 'image', src: datatrackRevenue, alt: 'DataTrack — graphique du chiffre d’affaires quotidien (données fictives)' },
+      { type: 'image', src: datatrackCategories, alt: 'DataTrack — chiffre d’affaires par catégorie (données fictives)' },
+    ],
+    tags: ['Python', 'SQL', 'Streamlit', 'Pandas', 'SQLite'],
+    type: 'Projet personnel',
+    highlights: ['Indicateurs et filtres interactifs', 'Contrôles de qualité des données', 'Tests automatisés'],
+    github: 'https://github.com/loun0009/DataTrack',
+  },
   {
     title: "Gestionnaire d'emploi du temps",
     description: "Projet scolaire en groupe d'application web de gestion d'emploi du temps de professeur grâce à l'importation d'un tableau excel, ou par attribution de cours sur l'application.",
