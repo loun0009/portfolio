@@ -21,17 +21,23 @@ import sky8 from '../assets/sky8.PNG';
 import sky9 from '../assets/sky9.PNG';
 import sky10 from '../assets/sky10.jpg';
 
-import datatrackRevenue from '../assets/datatrack-revenue.png';
-import datatrackCategories from '../assets/datatrack-categories.png';
+import datatrackOverview from '../assets/datatrack-overview.png';
+import datatrackProducts from '../assets/datatrack-products.png';
+import datatrackClients from '../assets/datatrack-clients.png';
+import datatrackOrders from '../assets/datatrack-orders.png';
+import datatrackQuality from '../assets/datatrack-quality.png';
 
 const projects = [
   {
     title: 'DataTrack — Analyse des ventes',
     description: 'Tableau de bord interactif développé avec Python, SQL et Streamlit pour analyser des ventes fictives, comparer deux périodes et vérifier la qualité des données.',
-    image: datatrackRevenue,
+    image: datatrackOverview,
     media: [
-      { type: 'image', src: datatrackRevenue, alt: 'DataTrack — graphique du chiffre d’affaires quotidien (données fictives)' },
-      { type: 'image', src: datatrackCategories, alt: 'DataTrack — chiffre d’affaires par catégorie (données fictives)' },
+      { type: 'image', src: datatrackOverview, alt: 'DataTrack — Vue générale et indicateurs clés (données fictives)' },
+      { type: 'image', src: datatrackProducts, alt: 'DataTrack — Analyse des produits (données fictives)' },
+      { type: 'image', src: datatrackClients, alt: 'DataTrack — Analyse des clients et des villes (données fictives)' },
+      { type: 'image', src: datatrackOrders, alt: 'DataTrack — Exploration et export des commandes (données fictives)' },
+      { type: 'image', src: datatrackQuality, alt: 'DataTrack — Contrôles de qualité des données (données fictives)' },
     ],
     tags: ['Python', 'SQL', 'Streamlit', 'Pandas', 'SQLite'],
     type: 'Projet personnel',
