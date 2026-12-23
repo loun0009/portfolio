@@ -10,16 +10,15 @@ import gestion3 from '../assets/gestion3.png';
 import gestion4 from '../assets/gestion4.png';
 import gestion5 from '../assets/gestion5.png';
 import portfolio from '../assets/portfolio.png';
-import sky1 from '../assets/sky1.PNG';
-import sky2 from '../assets/sky2.PNG';
-import sky3 from '../assets/sky3.PNG';
-import sky4 from '../assets/sky4.PNG';
-import sky5 from '../assets/sky5.PNG';
-import sky6 from '../assets/sky6.jpg';
-import sky7 from '../assets/sky7.PNG';
-import sky8 from '../assets/sky8.PNG';
-import sky9 from '../assets/sky9.PNG';
-import sky10 from '../assets/sky10.jpg';
+import skyAccueil from '../assets/skyscent-accueil.webp';
+import skyRecommandations from '../assets/skyscent-recommandations.webp';
+import skyCatalogue from '../assets/skyscent-catalogue.webp';
+import skyCarte from '../assets/skyscent-carte.webp';
+import skyProfil from '../assets/skyscent-profil.webp';
+import skyHistorique from '../assets/skyscent-historique.webp';
+import skyFavoris from '../assets/skyscent-favoris.webp';
+import skyStatistiques from '../assets/skyscent-statistiques.webp';
+import skyParametres from '../assets/skyscent-parametres.webp';
 
 import datatrackOverview from '../assets/datatrack-overview.png';
 import datatrackProducts from '../assets/datatrack-products.png';
@@ -108,24 +107,23 @@ const projects = [
     github: 'https://github.com/loun0009/portfolio',
   },
   {
-    title: 'Skyscent',
-    description: "Projet personnel de création d'une application de recommandation de parfums, permettant de découvrir de nouveaux parfums en fonction de ses préférences et de celles des autres utilisateurs. avec une propsition quotidienne de parfum en fonction de la météo.",
-    image: sky1,
+    title: 'SkyScent',
+    description: 'Application mobile de recommandations de parfums personnalisées selon la météo, les préférences et l’occasion. Catalogue de 607 références, collection, favoris, historique et statistiques. Les écrans personnels illustrent un compte de démonstration avec des données fictives.',
+    image: skyAccueil,
     media: [
-      { type: 'image', src: sky1, alt: 'Skyscent' },
-      { type: 'image', src: sky2, alt: 'Skyscent - aperçu 2' },
-      { type: 'image', src: sky3, alt: 'Skyscent - aperçu 3' },
-      { type: 'image', src: sky4, alt: 'Skyscent - aperçu 4' },
-      { type: 'image', src: sky5, alt: 'Skyscent - aperçu 5' },
-      { type: 'image', src: sky6, alt: 'Skyscent - aperçu 6' },
-      { type: 'image', src: sky7, alt: 'Skyscent - aperçu 7' },
-      { type: 'image', src: sky8, alt: 'Skyscent - aperçu 8' },
-      { type: 'image', src: sky9, alt: 'Skyscent - aperçu 9' },
-      { type: 'image', src: sky10, alt: 'Skyscent - aperçu 10' },
+      { type: 'image', src: skyAccueil, alt: 'SkyScent — Accueil et météo personnalisée' },
+      { type: 'image', src: skyRecommandations, alt: 'SkyScent — Collection personnelle et recommandations expliquées' },
+      { type: 'image', src: skyCatalogue, alt: 'SkyScent — Catalogue de 607 parfums avec recherche et filtres' },
+      { type: 'image', src: skyCarte, alt: 'SkyScent — Carte des parfumeries à proximité' },
+      { type: 'image', src: skyProfil, alt: 'SkyScent — Profil et raccourcis (compte de démonstration)' },
+      { type: 'image', src: skyHistorique, alt: 'SkyScent — Historique de port (données fictives)' },
+      { type: 'image', src: skyFavoris, alt: 'SkyScent — Parfums favoris (données fictives)' },
+      { type: 'image', src: skyStatistiques, alt: 'SkyScent — Statistiques calculées sur un historique fictif' },
+      { type: 'image', src: skyParametres, alt: 'SkyScent — Paramètres et rappel quotidien simulé' },
     ],
-    tags: ['TypeScript', 'React', 'Supabase','Expo'],
+    tags: ['TypeScript', 'React Native', 'Supabase', 'Expo'],
     type: 'Application mobile',
-    highlights: ['Recommandation personnalisée', 'Découverte de nouveaux parfums', 'Expérience utilisateur immersive'],
+    highlights: ['Recommandations météo explicables', 'Catalogue de 607 parfums', 'Suivi personnel et statistiques'],
     github: 'https://github.com/loun0009/Skyscent',
   }
 ];
