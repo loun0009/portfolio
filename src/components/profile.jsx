@@ -13,16 +13,16 @@ const education = [
     },
     {
         school: 'Esiee-it Paris',
-        degree: 'Titre d’ingénieur en informatique',
-        years: '2026 - 202X',
+        degree: 'Cycle ingénieur informatique',
+        years: '2026',
         details: 'Conception, développement, validation et travail en équipe',
     },
 ]
 
 const strengths = [
-    'Approche structurée des interfaces',
-    'Bonne base en PHP, React, API et SQL',
-    'Montée en compétence rapide sur un nouveau projet',
+    'Développement web et mobile',
+    'Analyse et qualité des données',
+    'API REST et tests unitaires',
 ]
 
 export default function Profile() {
@@ -32,11 +32,9 @@ export default function Profile() {
                 <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr]">
                     <div className="glass-panel rounded-[2rem] p-8 md:p-10">
                         <p className="text-sm font-semibold uppercase tracking-[0.25em] text-sky-600">Profil</p>
-                        <h2 className="section-title mt-4">Une base technique sérieuse, avec plus d’attention portée à l’expérience.</h2>
+                        <h2 className="section-title mt-4">Une formation informatique, des projets concrets et une expérience en entreprise.</h2>
                         <p className="mt-6 text-base leading-8 text-slate-600 md:text-lg">
-                            Étudiant en 1ère année d'école d'ingénieur à l'esiee-it, je souhaite me spécialiser dans le développement
-                            d’applications web. J’aime travailler sur des interfaces qui restent simples à utiliser tout en apportant
-                            du rythme, de la clarté.
+                            Issu d’une formation en informatique, je m’intéresse au développement logiciel, à la data et à l’intelligence artificielle. J’aime créer des applications utiles et transformer des données en informations exploitables.
                         </p>
                         <p className="mt-4 text-base leading-8 text-slate-600 md:text-lg">
                             Je recherche une alternance pour consolider mes acquis sur des projets concrets, avec un
@@ -51,6 +49,17 @@ export default function Profile() {
                                 </div>
                             ))}
                         </div>
+
+                        <article className="mt-8 rounded-[1.5rem] border border-sky-100 bg-sky-50/70 p-6">
+                            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-sky-700">Expérience professionnelle</p>
+                            <h3 className="mt-2 text-xl font-bold text-slate-950">Développeur junior — Stage</h3>
+                            <p className="mt-1 font-medium text-slate-700">Tilak Healthcare</p>
+                            <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-6 text-slate-700">
+                                <li>Développement de routes API.</li>
+                                <li>Correction de bugs côté frontend et backend.</li>
+                                <li>Écriture de tests unitaires pour un algorithme métier.</li>
+                            </ul>
+                        </article>
                     </div>
 
                     <div className="relative">
